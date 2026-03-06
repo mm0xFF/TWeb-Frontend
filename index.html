@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Maxim Maximciuc — Portfolio</title>
+  <title>Максим Максимчук — Портфолио</title>
 
   <!-- Bootstrap 5 -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
@@ -14,25 +14,25 @@
 
   <style>
     :root {
-      --accent: #00ff88;
-      --accent2: #00c8ff;
-      --bg-dark: #0a0a0f;
-      --bg-card: #12121a;
-      --bg-card2: #1a1a28;
-      --border: rgba(0,255,136,0.15);
-      --text-muted-custom: #8888aa;
+      --акцент: #00ff88;
+      --акцент2: #00c8ff;
+      --фон-тёмный: #0a0a0f;
+      --фон-карточки: #12121a;
+      --фон-карточки2: #1a1a28;
+      --граница: rgba(0,255,136,0.15);
+      --текст-серый: #8888aa;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: 'Inter', sans-serif;
-      background-color: var(--bg-dark);
+      background-color: var(--фон-тёмный);
       color: #e0e0f0;
       overflow-x: hidden;
     }
 
-    /* ── SCANLINE EFFECT ── */
+    /* ── СКАНЛАЙН ЭФФЕКТ ── */
     body::before {
       content: '';
       position: fixed;
@@ -48,17 +48,17 @@
       z-index: 9999;
     }
 
-    /* ── NAVBAR ── */
+    /* ── НАВИГАЦИЯ ── */
     .navbar-custom {
       background: rgba(10,10,15,0.92);
       backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid var(--граница);
       padding: 1rem 2rem;
     }
     .navbar-brand {
       font-family: 'JetBrains Mono', monospace;
       font-size: 1.1rem;
-      color: var(--accent) !important;
+      color: var(--акцент) !important;
       letter-spacing: 0.05em;
     }
     .nav-link {
@@ -67,17 +67,17 @@
       letter-spacing: 0.03em;
       transition: color .2s;
     }
-    .nav-link:hover { color: var(--accent) !important; }
+    .nav-link:hover { color: var(--акцент) !important; }
 
-    /* ── HERO ── */
-    #hero {
+    /* ── ГЛАВНАЯ СЕКЦИЯ ── */
+    #главная {
       min-height: 100vh;
       display: flex;
       align-items: center;
       padding: 6rem 0 4rem;
       position: relative;
     }
-    .hero-grid-bg {
+    .сетка-фон {
       position: absolute;
       inset: 0;
       background-image:
@@ -85,7 +85,7 @@
         linear-gradient(90deg, rgba(0,255,136,0.04) 1px, transparent 1px);
       background-size: 50px 50px;
     }
-    .hero-glow {
+    .свечение {
       position: absolute;
       width: 600px; height: 600px;
       background: radial-gradient(circle, rgba(0,255,136,0.08) 0%, transparent 70%);
@@ -94,68 +94,68 @@
       pointer-events: none;
     }
 
-    .avatar-wrap {
+    .аватар-обёртка {
       position: relative;
       display: inline-block;
     }
-    .avatar-ring {
+    .аватар-кольцо {
       width: 180px; height: 180px;
       border-radius: 50%;
-      border: 2px solid var(--accent);
+      border: 2px solid var(--акцент);
       padding: 4px;
-      background: var(--bg-card);
+      background: var(--фон-карточки);
       display: flex; align-items: center; justify-content: center;
       box-shadow: 0 0 40px rgba(0,255,136,0.2), inset 0 0 20px rgba(0,255,136,0.05);
     }
-    .avatar-icon {
+    .аватар-иконка {
       font-size: 5rem;
-      color: var(--accent);
+      color: var(--акцент);
       opacity: 0.8;
     }
-    .status-dot {
+    .статус-точка {
       position: absolute;
       bottom: 10px; right: 10px;
       width: 18px; height: 18px;
-      background: var(--accent);
+      background: var(--акцент);
       border-radius: 50%;
-      border: 3px solid var(--bg-dark);
-      box-shadow: 0 0 10px var(--accent);
-      animation: pulse-dot 2s infinite;
+      border: 3px solid var(--фон-тёмный);
+      box-shadow: 0 0 10px var(--акцент);
+      animation: пульс-точка 2s infinite;
     }
-    @keyframes pulse-dot {
-      0%,100% { box-shadow: 0 0 8px var(--accent); }
-      50%      { box-shadow: 0 0 18px var(--accent); }
+    @keyframes пульс-точка {
+      0%,100% { box-shadow: 0 0 8px var(--акцент); }
+      50%      { box-shadow: 0 0 18px var(--акцент); }
     }
 
-    .hero-tag {
+    .герой-тег {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.8rem;
-      color: var(--accent);
+      color: var(--акцент);
       letter-spacing: 0.12em;
       text-transform: uppercase;
       margin-bottom: 0.5rem;
     }
-    .hero-name {
+    .герой-имя {
       font-size: clamp(2.2rem, 5vw, 3.5rem);
       font-weight: 700;
       line-height: 1.1;
       letter-spacing: -0.01em;
     }
-    .hero-name span { color: var(--accent); }
-    .hero-subtitle {
+    .герой-имя span { color: var(--акцент); }
+    .герой-подзаголовок {
       font-family: 'JetBrains Mono', monospace;
       font-size: 1rem;
-      color: var(--accent2);
+      color: var(--акцент2);
       margin: 0.6rem 0 1.2rem;
     }
-    .hero-subtitle::before { content: '> '; opacity: 0.5; }
-    .hero-desc {
-      color: var(--text-muted-custom);
+    .герой-подзаголовок::before { content: '> '; opacity: 0.5; }
+    .герой-описание {
+      color: var(--текст-серый);
       font-size: 1rem;
       line-height: 1.7;
       max-width: 480px;
     }
-    .hero-btn {
+    .герой-кнопка {
       display: inline-flex; align-items: center; gap: 8px;
       padding: 0.65rem 1.5rem;
       border-radius: 6px;
@@ -164,262 +164,262 @@
       text-decoration: none;
       transition: all .25s;
     }
-    .btn-primary-custom {
-      background: var(--accent);
+    .кнопка-основная {
+      background: var(--акцент);
       color: #0a0a0f;
-      border: 2px solid var(--accent);
+      border: 2px solid var(--акцент);
     }
-    .btn-primary-custom:hover {
+    .кнопка-основная:hover {
       background: transparent;
-      color: var(--accent);
+      color: var(--акцент);
       box-shadow: 0 0 20px rgba(0,255,136,0.3);
     }
-    .btn-secondary-custom {
+    .кнопка-вторичная {
       background: transparent;
       color: #e0e0f0;
       border: 2px solid rgba(255,255,255,0.15);
     }
-    .btn-secondary-custom:hover {
-      border-color: var(--accent2);
-      color: var(--accent2);
+    .кнопка-вторичная:hover {
+      border-color: var(--акцент2);
+      color: var(--акцент2);
     }
 
-    /* ── SECTION WRAPPER ── */
-    .section-wrap {
+    /* ── ОБЁРТКА СЕКЦИИ ── */
+    .секция {
       padding: 5rem 0;
     }
-    .section-title {
+    .секция-метка {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.78rem;
-      color: var(--accent);
+      color: var(--акцент);
       letter-spacing: 0.15em;
       text-transform: uppercase;
       margin-bottom: 0.4rem;
     }
-    .section-heading {
+    .секция-заголовок {
       font-size: 2rem;
       font-weight: 700;
       margin-bottom: 0.3rem;
     }
-    .section-line {
+    .секция-линия {
       width: 48px; height: 2px;
-      background: var(--accent);
+      background: var(--акцент);
       margin-bottom: 2.5rem;
       border-radius: 2px;
     }
 
-    /* ── ABOUT CARD ── */
-    .about-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
+    /* ── КАРТОЧКА О СЕБЕ ── */
+    .карточка-о-себе {
+      background: var(--фон-карточки);
+      border: 1px solid var(--граница);
       border-radius: 12px;
       padding: 2rem;
     }
-    .about-card p {
-      color: var(--text-muted-custom);
+    .карточка-о-себе p {
+      color: var(--текст-серый);
       line-height: 1.8;
       font-size: 0.97rem;
     }
-    .info-row {
+    .строка-инфо {
       display: flex; align-items: center; gap: 10px;
       color: #ccc; font-size: 0.9rem;
       padding: 0.55rem 0;
       border-bottom: 1px solid rgba(255,255,255,0.05);
     }
-    .info-row:last-child { border-bottom: none; }
-    .info-row i { color: var(--accent); font-size: 1rem; width: 18px; }
+    .строка-инфо:last-child { border-bottom: none; }
+    .строка-инфо i { color: var(--акцент); font-size: 1rem; width: 18px; }
 
-    /* ── SKILLS ── */
-    .skill-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
+    /* ── НАВЫКИ ── */
+    .карточка-навык {
+      background: var(--фон-карточки);
+      border: 1px solid var(--граница);
       border-radius: 12px;
       padding: 1.6rem;
       height: 100%;
       transition: transform .25s, box-shadow .25s, border-color .25s;
     }
-    .skill-card:hover {
+    .карточка-навык:hover {
       transform: translateY(-4px);
       box-shadow: 0 8px 32px rgba(0,255,136,0.1);
       border-color: rgba(0,255,136,0.4);
     }
-    .skill-icon {
+    .навык-иконка {
       font-size: 2rem;
       margin-bottom: 0.8rem;
       display: block;
     }
-    .skill-name {
+    .навык-название {
       font-weight: 700;
       font-size: 1rem;
       margin-bottom: 0.3rem;
     }
-    .skill-desc {
+    .навык-описание {
       font-size: 0.82rem;
-      color: var(--text-muted-custom);
+      color: var(--текст-серый);
       line-height: 1.5;
     }
-    .skill-badge {
+    .навык-уровень {
       display: inline-block;
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.7rem;
       padding: 2px 8px;
       border-radius: 4px;
       background: rgba(0,255,136,0.1);
-      color: var(--accent);
+      color: var(--акцент);
       border: 1px solid rgba(0,255,136,0.2);
       margin-top: 0.6rem;
     }
 
-    /* ── EDUCATION ── */
-    .edu-timeline {
+    /* ── ОБРАЗОВАНИЕ ── */
+    .таймлайн {
       position: relative;
       padding-left: 2rem;
     }
-    .edu-timeline::before {
+    .таймлайн::before {
       content: '';
       position: absolute;
       left: 0; top: 8px; bottom: 8px;
       width: 2px;
-      background: linear-gradient(to bottom, var(--accent), var(--accent2));
+      background: linear-gradient(to bottom, var(--акцент), var(--акцент2));
       border-radius: 2px;
     }
-    .edu-item {
+    .таймлайн-элемент {
       position: relative;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
+      background: var(--фон-карточки);
+      border: 1px solid var(--граница);
       border-radius: 12px;
       padding: 1.5rem 1.6rem;
       margin-bottom: 1.2rem;
     }
-    .edu-item::before {
+    .таймлайн-элемент::before {
       content: '';
       position: absolute;
       left: -2.5rem; top: 1.6rem;
       width: 12px; height: 12px;
       border-radius: 50%;
-      background: var(--accent);
-      border: 2px solid var(--bg-dark);
-      box-shadow: 0 0 10px var(--accent);
+      background: var(--акцент);
+      border: 2px solid var(--фон-тёмный);
+      box-shadow: 0 0 10px var(--акцент);
     }
-    .edu-degree {
+    .образование-степень {
       font-weight: 700;
       font-size: 1rem;
       color: #fff;
     }
-    .edu-institution {
+    .образование-место {
       font-size: 0.88rem;
-      color: var(--accent2);
+      color: var(--акцент2);
       margin: 0.2rem 0 0.1rem;
     }
-    .edu-year {
+    .образование-год {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.8rem;
-      color: var(--text-muted-custom);
+      color: var(--текст-серый);
     }
 
-    /* ── CONTACT ── */
-    #contact {
-      background: var(--bg-card2);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
+    /* ── КОНТАКТЫ ── */
+    #контакты {
+      background: var(--фон-карточки2);
+      border-top: 1px solid var(--граница);
+      border-bottom: 1px solid var(--граница);
     }
-    .contact-link {
+    .ссылка-контакт {
       display: flex; align-items: center; gap: 14px;
       padding: 1.1rem 1.5rem;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
+      background: var(--фон-карточки);
+      border: 1px solid var(--граница);
       border-radius: 10px;
       text-decoration: none;
       color: #e0e0f0;
       transition: all .2s;
       margin-bottom: 0.8rem;
     }
-    .contact-link:hover {
-      border-color: var(--accent);
-      color: var(--accent);
+    .ссылка-контакт:hover {
+      border-color: var(--акцент);
+      color: var(--акцент);
       box-shadow: 0 0 20px rgba(0,255,136,0.1);
       transform: translateX(4px);
     }
-    .contact-link i { font-size: 1.3rem; color: var(--accent); }
-    .contact-link-label { font-size: 0.78rem; color: var(--text-muted-custom); }
-    .contact-link-val { font-size: 0.95rem; font-weight: 600; }
+    .ссылка-контакт i { font-size: 1.3rem; color: var(--акцент); }
+    .контакт-подпись { font-size: 0.78rem; color: var(--текст-серый); }
+    .контакт-значение { font-size: 0.95rem; font-weight: 600; }
 
-    /* ── FOOTER ── */
+    /* ── ФУТЕР ── */
     footer {
       padding: 2rem;
       text-align: center;
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.78rem;
-      color: var(--text-muted-custom);
-      border-top: 1px solid var(--border);
+      color: var(--текст-серый);
+      border-top: 1px solid var(--граница);
     }
-    footer span { color: var(--accent); }
+    footer span { color: var(--акцент); }
 
-    /* ── MISC ── */
-    .divider {
+    /* ── РАЗДЕЛИТЕЛЬ ── */
+    .разделитель {
       height: 1px;
-      background: linear-gradient(90deg, transparent, var(--border), transparent);
+      background: linear-gradient(90deg, transparent, var(--граница), transparent);
       margin: 0;
     }
   </style>
 </head>
 <body>
 
-<!-- NAVBAR -->
+<!-- НАВИГАЦИЯ -->
 <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
   <div class="container">
-    <a class="navbar-brand" href="#">mm0xFF<span style="color:#00c8ff">;</span></a>
-    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+    <a class="navbar-brand" href="#">мм0xFF<span style="color:#00c8ff">;</span></a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#навМеню">
       <i class="bi bi-list text-white fs-4"></i>
     </button>
-    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+    <div class="collapse navbar-collapse justify-content-end" id="навМеню">
       <ul class="navbar-nav gap-3">
-        <li class="nav-item"><a class="nav-link" href="#about">О себе</a></li>
-        <li class="nav-item"><a class="nav-link" href="#skills">Навыки</a></li>
-        <li class="nav-item"><a class="nav-link" href="#education">Образование</a></li>
-        <li class="nav-item"><a class="nav-link" href="#contact">Контакты</a></li>
+        <li class="nav-item"><a class="nav-link" href="#о-себе">О себе</a></li>
+        <li class="nav-item"><a class="nav-link" href="#навыки">Навыки</a></li>
+        <li class="nav-item"><a class="nav-link" href="#образование">Образование</a></li>
+        <li class="nav-item"><a class="nav-link" href="#контакты">Контакты</a></li>
       </ul>
     </div>
   </div>
 </nav>
 
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-grid-bg"></div>
-  <div class="hero-glow"></div>
+<!-- ГЛАВНАЯ -->
+<section id="главная">
+  <div class="сетка-фон"></div>
+  <div class="свечение"></div>
   <div class="container position-relative">
     <div class="row align-items-center g-5">
       <div class="col-lg-6 order-lg-2 text-center">
-        <div class="avatar-wrap d-inline-block">
-          <div class="avatar-ring">
-            <i class="bi bi-person-fill avatar-icon"></i>
+        <div class="аватар-обёртка d-inline-block">
+          <div class="аватар-кольцо">
+            <i class="bi bi-person-fill аватар-иконка"></i>
           </div>
-          <div class="status-dot"></div>
+          <div class="статус-точка"></div>
         </div>
         <div class="mt-3">
           <span class="badge rounded-pill px-3 py-2"
             style="background:rgba(0,200,255,0.1);border:1px solid rgba(0,200,255,0.25);
                    color:#00c8ff;font-family:'JetBrains Mono',monospace;font-size:.75rem;">
-            <i class="bi bi-mortarboard-fill me-1"></i>SI-243 · MIT
+            <i class="bi bi-mortarboard-fill me-1"></i>СИ-243 · МИТ
           </span>
         </div>
       </div>
       <div class="col-lg-6 order-lg-1">
-        <p class="hero-tag"><i class="bi bi-terminal me-2"></i>portfolio.init()</p>
-        <h1 class="hero-name">
-          Maxim<br><span>Maximciuc</span>
+        <p class="герой-тег"><i class="bi bi-terminal me-2"></i>портфолио.инициализация()</p>
+        <h1 class="герой-имя">
+          Максим<br><span>Максимчук</span>
         </h1>
-        <p class="hero-subtitle">Reverse Engineer &amp; Low-Level Developer</p>
-        <p class="hero-desc">
-          Студент Молдавского Института Технологий. Специализируюсь на низкоуровневом
-          программировании, реверс-инжиниринге и анализе бинарных файлов.
-          Пишу код ближе к железу, чем к облакам.
+        <p class="герой-подзаголовок">Реверс-инженер и низкоуровневый разработчик</p>
+        <p class="герой-описание">
+          Студент Молдавского Института Технологий. Специализируюсь на
+          низкоуровневом программировании, реверс-инжиниринге и анализе
+          бинарных файлов. Пишу код ближе к железу, чем к облакам.
         </p>
         <div class="d-flex flex-wrap gap-3 mt-4">
-          <a href="#contact" class="hero-btn btn-primary-custom">
+          <a href="#контакты" class="герой-кнопка кнопка-основная">
             <i class="bi bi-send-fill"></i> Связаться
           </a>
-          <a href="#skills" class="hero-btn btn-secondary-custom">
+          <a href="#навыки" class="герой-кнопка кнопка-вторичная">
             <i class="bi bi-code-slash"></i> Мои навыки
           </a>
         </div>
@@ -428,21 +428,21 @@
   </div>
 </section>
 
-<div class="divider"></div>
+<div class="разделитель"></div>
 
-<!-- ABOUT -->
-<section id="about" class="section-wrap">
+<!-- О СЕБЕ -->
+<section id="о-себе" class="секция">
   <div class="container">
-    <p class="section-title"><i class="bi bi-person-lines-fill me-2"></i>01. about</p>
-    <h2 class="section-heading">О себе</h2>
-    <div class="section-line"></div>
+    <p class="секция-метка"><i class="bi bi-person-lines-fill me-2"></i>01. о себе</p>
+    <h2 class="секция-заголовок">О себе</h2>
+    <div class="секция-линия"></div>
     <div class="row g-4">
       <div class="col-lg-7">
-        <div class="about-card">
+        <div class="карточка-о-себе">
           <p>
-            Привет! Меня зовут <strong style="color:#fff">Maxim Maximciuc</strong>.
-            Я студент факультета Молдавского Института Технологий (MIT), группа SI-243.
-            Моя страсть — это всё, что работает близко к «железу»: реверс-инжиниринг,
+            Привет! Меня зовут <strong style="color:#fff">Максим Максимчук</strong>.
+            Я студент Молдавского Института Технологий (МИТ), группа СИ-243.
+            Моя страсть — всё, что работает близко к «железу»: реверс-инжиниринг,
             написание кода на ассемблере и глубокое понимание того, как программы
             работают на уровне машинных инструкций.
           </p>
@@ -455,24 +455,24 @@
         </div>
       </div>
       <div class="col-lg-5">
-        <div class="about-card">
-          <div class="info-row">
+        <div class="карточка-о-себе">
+          <div class="строка-инфо">
             <i class="bi bi-person-badge"></i>
-            <div><span style="font-size:.78rem;color:#666">Имя</span><br/>Maxim Maximciuc</div>
+            <div><span style="font-size:.78rem;color:#666">Имя</span><br/>Максим Максимчук</div>
           </div>
-          <div class="info-row">
+          <div class="строка-инфо">
             <i class="bi bi-building"></i>
-            <div><span style="font-size:.78rem;color:#666">Университет</span><br/>MIT — Молдавский Институт Технологий</div>
+            <div><span style="font-size:.78rem;color:#666">Университет</span><br/>МИТ — Молдавский Институт Технологий</div>
           </div>
-          <div class="info-row">
+          <div class="строка-инфо">
             <i class="bi bi-collection"></i>
-            <div><span style="font-size:.78rem;color:#666">Группа</span><br/>SI-243</div>
+            <div><span style="font-size:.78rem;color:#666">Группа</span><br/>СИ-243</div>
           </div>
-          <div class="info-row">
+          <div class="строка-инфо">
             <i class="bi bi-envelope-fill"></i>
-            <div><span style="font-size:.78rem;color:#666">E-mail</span><br/>maxim.maximciuc@isa.utm.md</div>
+            <div><span style="font-size:.78rem;color:#666">Электронная почта</span><br/>maxim.maximciuc@isa.utm.md</div>
           </div>
-          <div class="info-row">
+          <div class="строка-инфо">
             <i class="bi bi-github"></i>
             <div><span style="font-size:.78rem;color:#666">GitHub</span><br/>mm0xFF</div>
           </div>
@@ -482,61 +482,62 @@
   </div>
 </section>
 
-<div class="divider"></div>
+<div class="разделитель"></div>
 
-<!-- SKILLS -->
-<section id="skills" class="section-wrap" style="background:var(--bg-card2)">
+<!-- НАВЫКИ -->
+<section id="навыки" class="секция" style="background:var(--фон-карточки2)">
   <div class="container">
-    <p class="section-title"><i class="bi bi-cpu me-2"></i>02. skills</p>
-    <h2 class="section-heading">Навыки</h2>
-    <div class="section-line"></div>
+    <p class="секция-метка"><i class="bi bi-cpu me-2"></i>02. навыки</p>
+    <h2 class="секция-заголовок">Навыки</h2>
+    <div class="секция-линия"></div>
     <div class="row g-4">
 
       <div class="col-sm-6 col-xl-3">
-        <div class="skill-card">
-          <span class="skill-icon">⚙️</span>
-          <div class="skill-name">C++</div>
-          <div class="skill-desc">
-            Системное программирование, управление памятью, написание эффективного
-            низкоуровневого кода. Работа с указателями и сырой памятью.
+        <div class="карточка-навык">
+          <span class="навык-иконка">⚙️</span>
+          <div class="навык-название">C++</div>
+          <div class="навык-описание">
+            Системное программирование, управление памятью, написание
+            эффективного низкоуровневого кода. Работа с указателями и
+            сырой памятью.
           </div>
-          <span class="skill-badge">Advanced</span>
+          <span class="навык-уровень">Продвинутый</span>
         </div>
       </div>
 
       <div class="col-sm-6 col-xl-3">
-        <div class="skill-card">
-          <span class="skill-icon">🔍</span>
-          <div class="skill-name">Reverse Engineering</div>
-          <div class="skill-desc">
-            Анализ скомпилированных программ, декомпиляция, изучение алгоритмов
-            без исходного кода. Инструменты: IDA Pro, Ghidra.
+        <div class="карточка-навык">
+          <span class="навык-иконка">🔍</span>
+          <div class="навык-название">Реверс-инжиниринг</div>
+          <div class="навык-описание">
+            Анализ скомпилированных программ, декомпиляция, изучение
+            алгоритмов без исходного кода. Инструменты: IDA Pro, Ghidra.
           </div>
-          <span class="skill-badge">Advanced</span>
+          <span class="навык-уровень">Продвинутый</span>
         </div>
       </div>
 
       <div class="col-sm-6 col-xl-3">
-        <div class="skill-card">
-          <span class="skill-icon">📟</span>
-          <div class="skill-name">Assembly x86/x64</div>
-          <div class="skill-desc">
-            Чтение и написание ассемблерного кода. Понимание ABI, стека вызовов,
-            соглашений о вызовах и работы с регистрами процессора.
+        <div class="карточка-навык">
+          <span class="навык-иконка">📟</span>
+          <div class="навык-название">Ассемблер x86/x64</div>
+          <div class="навык-описание">
+            Чтение и написание ассемблерного кода. Понимание стека вызовов,
+            ABI, соглашений о вызовах и работы с регистрами процессора.
           </div>
-          <span class="skill-badge">Intermediate+</span>
+          <span class="навык-уровень">Средний+</span>
         </div>
       </div>
 
       <div class="col-sm-6 col-xl-3">
-        <div class="skill-card">
-          <span class="skill-icon">🛡️</span>
-          <div class="skill-name">Анализ уязвимостей</div>
-          <div class="skill-desc">
-            Поиск и исследование уязвимостей в бинарных файлах: buffer overflow,
-            use-after-free, ROP-цепочки. Работа с отладчиками GDB / x64dbg.
+        <div class="карточка-навык">
+          <span class="навык-иконка">🛡️</span>
+          <div class="навык-название">Анализ уязвимостей</div>
+          <div class="навык-описание">
+            Поиск и исследование уязвимостей в бинарных файлах: переполнение
+            буфера, ROP-цепочки. Отладчики: GDB, x64dbg, WinDbg.
           </div>
-          <span class="skill-badge">Learning</span>
+          <span class="навык-уровень">В изучении</span>
         </div>
       </div>
 
@@ -544,40 +545,40 @@
   </div>
 </section>
 
-<div class="divider"></div>
+<div class="разделитель"></div>
 
-<!-- EDUCATION -->
-<section id="education" class="section-wrap">
+<!-- ОБРАЗОВАНИЕ -->
+<section id="образование" class="секция">
   <div class="container">
-    <p class="section-title"><i class="bi bi-mortarboard me-2"></i>03. education</p>
-    <h2 class="section-heading">Образование</h2>
-    <div class="section-line"></div>
+    <p class="секция-метка"><i class="bi bi-mortarboard me-2"></i>03. образование</p>
+    <h2 class="секция-заголовок">Образование</h2>
+    <div class="секция-линия"></div>
     <div class="row">
       <div class="col-lg-8">
-        <div class="edu-timeline">
+        <div class="таймлайн">
 
-          <div class="edu-item">
-            <div class="edu-degree">🎓 Doctor Honoris Causa</div>
-            <div class="edu-institution">Молдавский Институт Технологий (MIT)</div>
-            <div class="edu-year">
+          <div class="таймлайн-элемент">
+            <div class="образование-степень">🎓 Доктор Хонорис Кауза</div>
+            <div class="образование-место">Молдавский Институт Технологий (МИТ)</div>
+            <div class="образование-год">
               <i class="bi bi-calendar3 me-1"></i>2042 &nbsp;·&nbsp;
-              <span style="color:var(--accent)">Почётная учёная степень</span>
+              <span style="color:var(--акцент)">Почётная учёная степень</span>
             </div>
-            <p style="font-size:.85rem;color:var(--text-muted-custom);margin-top:.6rem;">
-              Звание Doctor Honoris Causa присваивается как знак высочайшего
+            <p style="font-size:.85rem;color:var(--текст-серый);margin-top:.6rem;">
+              Звание «Доктор Хонорис Кауза» присваивается как знак высочайшего
               академического признания за выдающийся вклад в науку и технологии.
             </p>
           </div>
 
-          <div class="edu-item">
-            <div class="edu-degree">💻 Бакалавр — Информатика и Системы</div>
-            <div class="edu-institution">Молдавский Институт Технологий (MIT)</div>
-            <div class="edu-year">
+          <div class="таймлайн-элемент">
+            <div class="образование-степень">💻 Бакалавр — Информатика и Системы</div>
+            <div class="образование-место">Молдавский Институт Технологий (МИТ)</div>
+            <div class="образование-год">
               <i class="bi bi-calendar3 me-1"></i>2023 — 2027 &nbsp;·&nbsp;
-              <span style="color:var(--accent2)">В процессе</span>
+              <span style="color:var(--акцент2)">В процессе обучения</span>
             </div>
-            <p style="font-size:.85rem;color:var(--text-muted-custom);margin-top:.6rem;">
-              Группа SI-243. Изучение веб-технологий, алгоритмов,
+            <p style="font-size:.85rem;color:var(--текст-серый);margin-top:.6rem;">
+              Группа СИ-243. Изучение веб-технологий, алгоритмов,
               архитектуры ЭВМ и низкоуровневого программирования.
             </p>
           </div>
@@ -588,34 +589,34 @@
   </div>
 </section>
 
-<div class="divider"></div>
+<div class="разделитель"></div>
 
-<!-- CONTACT -->
-<section id="contact" class="section-wrap">
+<!-- КОНТАКТЫ -->
+<section id="контакты" class="секция">
   <div class="container">
-    <p class="section-title"><i class="bi bi-chat-dots me-2"></i>04. contact</p>
-    <h2 class="section-heading">Контакты</h2>
-    <div class="section-line"></div>
+    <p class="секция-метка"><i class="bi bi-chat-dots me-2"></i>04. контакты</p>
+    <h2 class="секция-заголовок">Контакты</h2>
+    <div class="секция-линия"></div>
     <div class="row g-4">
       <div class="col-lg-5">
-        <p style="color:var(--text-muted-custom);line-height:1.8;font-size:.97rem;">
+        <p style="color:var(--текст-серый);line-height:1.8;font-size:.97rem;">
           Хочешь обсудить проект, задать вопрос или просто поговорить о
-          реверс-инжиниринге? — Пиши, всегда рад.
+          реверс-инжиниринге? Пиши — всегда рад.
         </p>
       </div>
       <div class="col-lg-5 offset-lg-1">
-        <a href="mailto:maxim.maximciuc@isa.utm.md" class="contact-link">
+        <a href="mailto:maxim.maximciuc@isa.utm.md" class="ссылка-контакт">
           <i class="bi bi-envelope-fill"></i>
           <div>
-            <div class="contact-link-label">Email</div>
-            <div class="contact-link-val">maxim.maximciuc@isa.utm.md</div>
+            <div class="контакт-подпись">Электронная почта</div>
+            <div class="контакт-значение">maxim.maximciuc@isa.utm.md</div>
           </div>
         </a>
-        <a href="https://github.com/mm0xFF" target="_blank" class="contact-link">
+        <a href="https://github.com/mm0xFF" target="_blank" class="ссылка-контакт">
           <i class="bi bi-github"></i>
           <div>
-            <div class="contact-link-label">GitHub</div>
-            <div class="contact-link-val">github.com/mm0xFF</div>
+            <div class="контакт-подпись">GitHub</div>
+            <div class="контакт-значение">github.com/mm0xFF</div>
           </div>
         </a>
       </div>
@@ -623,22 +624,22 @@
   </div>
 </section>
 
-<!-- FOOTER -->
+<!-- ФУТЕР -->
 <footer>
-  <span>mm0xFF</span> · Maxim Maximciuc · SI-243 · MIT &nbsp;|&nbsp;
+  <span>мм0xFF</span> · Максим Максимчук · СИ-243 · МИТ &nbsp;|&nbsp;
   Лаб. №1 — Технологии Web &nbsp;·&nbsp; <span>2025</span>
 </footer>
 
 <!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-<!-- Smooth scroll -->
+<!-- Плавная прокрутка -->
 <script>
-  document.querySelectorAll('a[href^="#"]').forEach(a => {
-    a.addEventListener('click', e => {
-      e.preventDefault();
-      const target = document.querySelector(a.getAttribute('href'));
-      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  document.querySelectorAll('a[href^="#"]').forEach(function(ссылка) {
+    ссылка.addEventListener('click', function(событие) {
+      событие.preventDefault();
+      var цель = document.querySelector(ссылка.getAttribute('href'));
+      if (цель) цель.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   });
 </script>

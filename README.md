@@ -1,34 +1,36 @@
-# 🖥️ TWeb — Lab 1: Portfolio Page
+# 🖥️ ТВеб — Лаб. 1: Страница-портфолио
 
-**Autor:** Maxim Maximciuc
-**Grupă:** SI-243
-**Disciplina:** Tehnologii Web — FCIM.TWeb21.4
-**Laborator:** #1 — Familiarizarea cu structura unui document HTML/CSS
+**Автор:** Максим Максимчук
+**Группа:** СИ-243
+**Дисциплина:** Технологии Web — FCIM.TWeb21.4
+**Лабораторная:** №1 — Знакомство со структурой HTML/CSS документа
 
 ---
 
-## Descriere
+## Описание
 
-Pagina personală de portofoliu creată ca parte a Laboratorului #1 la disciplina **Tehnologii Web**.
+Личная страница-портфолио, созданная в рамках Лабораторной работы №1
+по дисциплине **Технологии Web**.
 
-Implementată folosind:
-- **HTML5** — structura semantică a documentului
-- **CSS3** — stilizare custom (variabile, animații, grid, flexbox)
-- **Bootstrap 5** — framework front-end responsiv
-- **Bootstrap Icons** — iconografie vectorială
+Использованные технологии:
+- **HTML5** — семантическая структура документа
+- **CSS3** — кастомная стилизация (переменные, анимации, grid, flexbox)
+- **Bootstrap 5** — адаптивный front-end фреймворк
+- **Bootstrap Icons** — векторные иконки
 
-## Structura proiectului
+## Структура проекта
 
 ```
 frontend/
-├── index.html    ← pagina principală (HTML + CSS inline + Bootstrap)
+├── index.html    ← главная страница (HTML + CSS + Bootstrap)
 └── README.md
 ```
 
-## Cum se rulează
+## Как запустить
 
-Deschide `index.html` direct în browser — nu sunt necesare dependențe externe locale (Bootstrap se încarcă via CDN).
+Открой `index.html` напрямую в браузере — внешние зависимости
+подключаются через CDN, локальная установка не требуется.
 
 ---
 
-*Universitatea Tehnică a Moldovei (MIT) · 2025*
+*Молдавский Институт Технологий (МИТ) · 2025*
